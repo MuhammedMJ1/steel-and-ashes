@@ -15,8 +15,8 @@
   var play = document.getElementById("play");
   if (play) play.addEventListener("click", function () {
     var f = document.createElement("iframe");
-    f.src = "https://www.youtube-nocookie.com/embed/-wRmF4Ff4JM?autoplay=1&rel=0&hl=" + root.lang;
-    f.title = "فولاذ ورماد STEEL & ASHES | إعلان اللعبة | Game Trailer";
+    f.src = "https://www.youtube-nocookie.com/embed/3sK_miZ7ZeM?autoplay=1&rel=0&hl=" + root.lang;
+    f.title = "فولاذ ورماد STEEL & ASHES 1.2.0 | إعلان التحديث الجديد | Update Trailer";
     f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     f.allowFullscreen = true;
     var s = document.getElementById("screen"); s.innerHTML = ""; s.appendChild(f);
