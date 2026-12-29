@@ -139,8 +139,8 @@ h2::after { content: ""; display: block; width: 183px; height: 32px; margin-top:
 .feat p { margin: 0; color: var(--muted); font-size: 16px; }
 
 /* gallery: the Play pictures, in the page's language */
-.gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
-.gallery figure { margin: 0; min-width: 0; }
+.gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.gallery figure { margin: 0; min-width: 0; flex: 0 0 calc((100% - 42px) / 4); }
 .gallery a { position: relative; display: block; overflow: hidden; background: #000; box-shadow: 0 0 0 2px #384043, 0 0 0 3px #070b0c, 0 6px 16px rgba(0,0,0,.5); }
 .gallery img { aspect-ratio: 16/9; object-fit: cover; width: 100%; transition: transform .25s ease; }
 .gallery a:hover img { transform: scale(1.04); }
@@ -163,7 +163,7 @@ dialog .key { position: fixed; top: 14px; inset-inline-end: 16px; min-height: 52
 
 @media (max-width: 980px) {
   .armies, .features { grid-template-columns: 1fr 1fr; }
-  .gallery { grid-template-columns: 1fr 1fr; }
+  .gallery figure { flex-basis: calc((100% - 14px) / 2); }
 }
 @media (max-width: 660px) {
   .features, .news ul { grid-template-columns: 1fr; }
