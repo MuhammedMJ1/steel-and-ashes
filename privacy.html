@@ -121,13 +121,14 @@
   <p>لنعرف كم شخصًا يفتح اللعبة كل يوم، ترسل نسخة المتجر من اللعبة مرة واحدة في اليوم إلى خادم اللعبة على خدمة «كلاودفلير» <span class="ltr">(Cloudflare)</span> رقمًا عشوائيًا تصنعه اللعبة على جهازك، ومعه رقم نسخة اللعبة والبلد المختار فيها. هذا الرقم ليس حسابك، ولا معرّف الإعلانات في جهازك، ولا يحمل اسمك. يُرسل سواء سجّلت الدخول أم لا، ولا يُرسل أثناء المعركة. ويحذفه الخادم بعد يومين، فلا يبقى إلا عدد اللاعبين في كل يوم.</p>
 
   <h3>تقارير الأعطال</h3>
-  <p>حين يحدث خطأ في نسخة المتجر من اللعبة على أندرويد، أو تفشل غرفة الأصدقاء أو الاتصال بمعركة عبر الإنترنت أو تسجيل الدخول، ترسل اللعبة تقريرًا قصيرًا إلى خادم اللعبة على خدمة «كلاودفلير» <span class="ltr">(Cloudflare)</span>، لنعرف الخلل ونصلحه. في التقرير:</p>
+  <p>حين يحدث خطأ في نسخة المتجر من اللعبة على أندرويد، أو تفشل غرفة الأصدقاء أو الاتصال بمعركة عبر الإنترنت أو تسجيل الدخول، أو لا يصل إلى هاتفك إعلان بعد عدة محاولات، ترسل اللعبة تقريرًا قصيرًا إلى خادم اللعبة على خدمة «كلاودفلير» <span class="ltr">(Cloudflare)</span>، لنعرف الخلل ونصلحه. في التقرير:</p>
   <ul>
     <li>نوع الهاتف، ونسخة أندرويد، وحجم الذاكرة، والمعالج الرسومي، ونسخة خدمات «جوجل بلاي».</li>
     <li>نسخة اللعبة، ونص الخطأ، وموضعه في شيفرة اللعبة.</li>
     <li>حال اللعبة لحظة الخطأ، مثل دقيقة المعركة والخريطة والجيوش، أو مرحلة الغرفة.</li>
     <li>منطقة خادم الاتصال الذي يصل إليه هاتفك، وسرعة الاتصال به.</li>
     <li>وسم عشوائي يتغير في كل مرة تُفتح فيها اللعبة.</li>
+    <li>في تقرير الإعلانات وحده، ومرة في اليوم على الأكثر: نص خطأ «جوجل»، وحال سؤال الموافقة على الإعلانات، وهل وصل إلى هاتفك إعلان من قبل.</li>
   </ul>
   <p>لا يحمل التقرير اسمك ولا اسم أي لاعب، ولا حسابك، ولا رمز الغرفة، ولا رسائل المحادثة، ولا معرّف جهازك أو معرّف الإعلانات، ولا بريدك، ولا بلدك. تحذف اللعبة الأسماء والرموز من نص الخطأ قبل إرساله، ولا يحفظ خادمنا عنوان شبكتك. ترسل اللعبة عشرين تقريرًا في اليوم على الأكثر، والخطأ المتكرر يُرسل مرة واحدة مع عدد مرات تكراره. ويحذف الخادم التقارير بعد ٣٠ يومًا.</p>
   <p>وترسل نسخة المتجر على أندرويد إلى الخادم نفسه، حين تصير اللعبة ثقيلة في معركة فقط، ومرة في اليوم على الأكثر، أرقامًا عن تلك المعركة: عدد الصور في الثانية، وزمن كل جزء من اللعبة، وما كان في المعركة، مثل عدد الوحدات والانفجارات، وحرارة الهاتف وذاكرته، والدقائق منذ فتح اللعبة، وجودة الصورة، ومعها الأرقام نفسها حين كانت المعركة خفيفة، وبيانات الهاتف المذكورة في أول القائمة أعلاه، لنخفّف اللعبة على الهواتف البطيئة. لا تحمل اسمك ولا حسابك، ويحذفها الخادم بعد ٣٠ يومًا.</p>
@@ -237,13 +238,14 @@
   <p>To know how many people open the game each day, the store version of the game sends the game's server on Cloudflare, once a day, a random number the game makes on your device, with the game's version number and the country chosen in the game. This number is not your account, not your device's advertising ID, and carries no name. It is sent whether you are signed in or not, and never during a battle. The server deletes it after two days, so only the number of players on each day is kept.</p>
 
   <h3>Fault reports</h3>
-  <p>When something goes wrong in the store version of the game on Android, an error in the game, or a friends' room, an online battle's connection or a sign-in failing, the game sends a short report to the game's server on Cloudflare, so we can find and fix the fault. A report holds:</p>
+  <p>When something goes wrong in the store version of the game on Android, an error in the game, or a friends' room, an online battle's connection or a sign-in failing, or no ad reaching your phone after several tries, the game sends a short report to the game's server on Cloudflare, so we can find and fix the fault. A report holds:</p>
   <ul>
     <li>the phone's model, the Android version, the memory size, the graphics chip and the Google Play services version;</li>
     <li>the game's version, the error's text and where in the game's code it happened;</li>
     <li>the game's state at that moment, such as the battle's minute, the map and the armies, or the room's stage;</li>
     <li>the region of the connection server your phone reaches, and how fast it answers;</li>
     <li>a random tag that changes every time the game starts.</li>
+    <li>in a report about ads alone, at most once a day: Google's error text, where the consent question about ads stands, and whether an ad ever reached your phone.</li>
   </ul>
   <p>A report holds no name, yours or any player's, no account, no room code, no chat, no device or advertising ID, no e-mail and no country. The game removes names and codes from the error's text before sending it, and our server does not keep your network address. The game sends at most 20 reports a day, and a repeated error once, with how many times it happened. The server deletes reports after 30 days.</p>
   <p>The store version on Android also sends the same server numbers about a battle in which the game became slow, only then and at most once a day: the frames per second, the time each part of the game takes, what was in the battle, such as the number of units and explosions, the phone's temperature and memory, the minutes since the game was opened and the picture quality, with the same numbers from when the battle ran well and the phone's details listed first above, so we can make the game lighter on slow phones. They carry no name and no account, and the server deletes them after 30 days.</p>
